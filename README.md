@@ -20,7 +20,7 @@
 
 ---
 
-### 🧑‍💻 About Me
+### 👨🏻‍💻 About Me
 
 I'm a Systems Analysis and Development student at the Federal Institute of Education, Science and Technology of Bahia (IF Baiano).
 
